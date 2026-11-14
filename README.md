@@ -13,6 +13,7 @@
   </picture>
 
   <p align="center">
+    <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=05070A" alt="LinkedIn" /></picture></a>
     <picture><img src="https://img.shields.io/badge/Email-hamidrezagb01@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=05070A" alt="Email" /></picture>
     <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=05070A" alt="GitHub" /></picture>
     <picture><img src="https://img.shields.io/badge/Status-Available%20for%20Projects-05070A?style=for-the-badge&logo=codeforces&logoColor=39FF14&labelColor=05070A" alt="Status" /></picture>
@@ -26,6 +27,7 @@
 
 ```yaml
 identity: Nick
+linkedin: https://www.linkedin.com/in/nick-dev-anh/
 education: B.S. in Computer Science
 specializations:
   - Computer Vision & Object Detection (OpenCV, YOLO)
@@ -114,6 +116,7 @@ Whether you need Computer Vision models, backend architectures, or intelligent a
 ```
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&borderColor=39FF14" alt="LinkedIn" /></picture></a>
   <picture><img src="https://img.shields.io/badge/Email-hamidrezagb01@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&borderColor=39FF14" alt="Email" /></picture>
   <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&borderColor=39FF14" alt="GitHub" /></picture>
 </p>
