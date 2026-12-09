@@ -9,14 +9,14 @@
 
   <!-- Dynamic Typewriter Terminal (Completely Non-Clickable) -->
   <picture>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1100&color=39FF14&center=true&vCenter=true&width=700&height=50&lines=Computer+Science+Graduate+%7C+AI+Engineer;Computer+Vision+Specialist+%7C+OpenCV+%26+YOLO;High-Performance+C%23+(.NET)+%26+Python+Solutions;Building+Intelligent+Pipelines+%26+Autonomous+Agents" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1100&color=39FF14&center=true&vCenter=true&width=700&height=50&lines=Applied+AI+%26+Python+Software+Developer;RAG+Systems+%26+ChromaDB+Vector+Search;LangGraph+Agents+%26+Tool+Calling;FastAPI+Backends+%26+Async+Python" alt="Typing SVG" />
   </picture>
 
   <p align="center">
     <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=05070A" alt="LinkedIn" /></picture></a>
-    <picture><img src="https://img.shields.io/badge/Email-hamidrezagb01@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=05070A" alt="Email" /></picture>
+    <picture><img src="https://img.shields.io/badge/Email-nick.dev.anh@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=05070A" alt="Email" /></picture>
     <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=05070A" alt="GitHub" /></picture>
-    <picture><img src="https://img.shields.io/badge/Status-Available%20for%20Projects-05070A?style=for-the-badge&logo=codeforces&logoColor=39FF14&labelColor=05070A" alt="Status" /></picture>
+    <picture><img src="https://img.shields.io/badge/Status-Open%20to%20AI%20Roles-05070A?style=for-the-badge&logo=codeforces&logoColor=39FF14&labelColor=05070A" alt="Status" /></picture>
   </p>
 
 </div>
@@ -29,58 +29,55 @@
 identity: Nick
 linkedin: https://www.linkedin.com/in/nick-dev-anh/
 education: B.S. in Computer Science
-specializations:
-  - Computer Vision & Object Detection (OpenCV, YOLO)
-  - Full-Stack Backend Systems & APIs (C#, .NET, Python)
-  - Intelligent Data Extraction & Automation (Pydantic, Playwright)
-current_focus: Building production-grade AI pipelines and multi-agent workflows
-open_for: Freelance projects, AI engineering contracts, & tech collaborations
+focus:
+  - Applied AI & LLM Applications (RAG, LangGraph, Gemini API)
+  - Async Python Backends & APIs (FastAPI, Pydantic V2, SQLAlchemy 2.0)
+  - Vector Databases & Evaluation (ChromaDB, Cosine Search, Pytest)
+currently_building: LLM evaluation, hallucination guardrails & multi-tenant AI agents
+open_for: Junior / Applied AI Engineer & Python Backend Developer roles
 ```
 
-- 👁️ **Computer Vision & AI**: Developing real-time detection, tracking, and vision systems using **OpenCV**, **YOLO**, and deep learning neural architectures in **PyTorch**.
-- ⚙️ **Backend & Enterprise Architecture**: Designing scalable backend solutions and relational data persistence using **C# (.NET)**, **Microsoft SQL Server**, and modern RESTful APIs.
-- 🤖 **Intelligent Automation**: Authoring automated scrapers and resilient extraction pipelines leveraging **Playwright**, **BeautifulSoup**, and structured schema validation via **Pydantic**.
-- 🌐 **Modern Web Interfaces**: Developing sleek, responsive web client components using **HTML5**, **CSS3**, and **JavaScript**.
+- 🧠 **LLMs, RAG & AI Agents**: Building Retrieval-Augmented Generation pipelines with **ChromaDB** and stateful **LangGraph** ReAct agents with tool calling and multi-turn memory.
+- ⚙️ **Async Python & FastAPI Backends**: Designing clean, type-safe REST APIs with **FastAPI**, **Pydantic V2**, `asyncio` / `httpx`, and **JWT + bcrypt** authentication.
+- 🗄️ **Hybrid Data & Vector Storage**: Combining **Async SQLAlchemy 2.0** relational models with vector embeddings and tenant-isolated tool bindings.
+- 📊 **ML Foundations**: Hands-on background in **PyTorch**, **Scikit-Learn**, **Pandas**, and **NumPy** for classification, anomaly detection, and data pipelines.
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🛠️ Technical Stack
 
 <div align="center">
 
-#### 🧠 Artificial Intelligence & Computer Vision
+#### 🧠 LLMs, RAG & Agents
 <p>
-  <picture><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" /></picture>
-  <picture><img src="https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=39FF14" alt="OpenCV" /></picture>
-  <picture><img src="https://img.shields.io/badge/YOLO-0D1117?style=for-the-badge&logo=target&logoColor=39FF14" alt="YOLO" /></picture>
+  <picture><img src="https://img.shields.io/badge/Python_3.12-0D1117?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" /></picture>
+  <picture><img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langchain&logoColor=39FF14" alt="LangGraph" /></picture>
+  <picture><img src="https://img.shields.io/badge/Google_Gemini_API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="Gemini API" /></picture>
+  <picture><img src="https://img.shields.io/badge/ChromaDB-0D1117?style=for-the-badge&logo=databricks&logoColor=39FF14" alt="ChromaDB" /></picture>
+</p>
+
+#### ⚙️ Backend, Validation & Databases
+<p>
+  <picture><img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=39FF14" alt="FastAPI" /></picture>
+  <picture><img src="https://img.shields.io/badge/Pydantic_V2-0D1117?style=for-the-badge&logo=pydantic&logoColor=39FF14" alt="Pydantic" /></picture>
+  <picture><img src="https://img.shields.io/badge/SQLAlchemy_2.0-0D1117?style=for-the-badge&logo=sqlalchemy&logoColor=39FF14" alt="SQLAlchemy" /></picture>
+  <picture><img src="https://img.shields.io/badge/SQLite_%2F_SQL-0D1117?style=for-the-badge&logo=sqlite&logoColor=39FF14" alt="SQLite" /></picture>
+</p>
+
+#### 📊 Core ML & Tooling
+<p>
   <picture><img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=39FF14" alt="PyTorch" /></picture>
-  <picture><img src="https://img.shields.io/badge/Pydantic-0D1117?style=for-the-badge&logo=pydantic&logoColor=39FF14" alt="Pydantic" /></picture>
+  <picture><img src="https://img.shields.io/badge/Scikit--Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=39FF14" alt="Scikit-Learn" /></picture>
   <picture><img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=39FF14" alt="Pandas" /></picture>
-</p>
-
-#### ⚙️ Backend, Systems & Databases
-<p>
-  <picture><img src="https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=39FF14" alt="C#" /></picture>
-  <picture><img src="https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=39FF14" alt=".NET" /></picture>
-  <picture><img src="https://img.shields.io/badge/Microsoft_SQL_Server-0D1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=39FF14" alt="SQL Server" /></picture>
-  <picture><img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=39FF14" alt="Playwright" /></picture>
-  <picture><img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=39FF14" alt="REST APIs" /></picture>
-</p>
-
-#### 🌐 Frontend & Tooling
-<p>
-  <picture><img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=39FF14" alt="JavaScript" /></picture>
-  <picture><img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=39FF14" alt="HTML5" /></picture>
-  <picture><img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=39FF14" alt="CSS3" /></picture>
-  <picture><img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git" /></picture>
-  <picture><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" /></picture>
+  <picture><img src="https://img.shields.io/badge/Pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=39FF14" alt="Pytest" /></picture>
+  <picture><img src="https://img.shields.io/badge/Git_%26_GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" /></picture>
 </p>
 
 </div>
 
 ---
 
-### 📊 Engineering Focus & Real-Time Metrics
+### 📊 GitHub Activity
 
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
   <tr align="center">
@@ -95,13 +92,6 @@ open_for: Freelance projects, AI engineering contracts, & tech collaborations
       </picture>
     </td>
   </tr>
-  <tr align="center">
-    <td colspan="2" valign="top" style="padding: 6px;">
-      <picture>
-        <img width="1000" src="./assets/languages.svg" alt="Core Languages and Domains" />
-      </picture>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -111,13 +101,12 @@ open_for: Freelance projects, AI engineering contracts, & tech collaborations
 <div align="center">
 
 ```text
-Let's build intelligent solutions together.
-Whether you need Computer Vision models, backend architectures, or intelligent automation pipelines:
+Always learning, building, and shipping practical AI systems in Python.
 ```
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&borderColor=39FF14" alt="LinkedIn" /></picture></a>
-  <picture><img src="https://img.shields.io/badge/Email-hamidrezagb01@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&borderColor=39FF14" alt="Email" /></picture>
+  <picture><img src="https://img.shields.io/badge/Email-nick.dev.anh@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&borderColor=39FF14" alt="Email" /></picture>
   <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&borderColor=39FF14" alt="GitHub" /></picture>
 </p>
 
