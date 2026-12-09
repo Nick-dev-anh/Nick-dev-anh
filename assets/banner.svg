@@ -57,18 +57,13 @@
       0%, 100% { opacity: 0.3; transform: scale(1); }
       50% { opacity: 0.9; transform: scale(1.15); }
     }
-    @keyframes scanline {
-      0% { transform: translateY(0); opacity: 0.15; }
-      50% { opacity: 0.3; }
-      100% { transform: translateY(280px); opacity: 0.05; }
-    }
     .pulsing-dot {
       animation: pulseMarker 3s ease-in-out infinite;
       transform-origin: 840px 60px;
     }
   </style>
 
-  <!-- Base Dark Canvas (70% Deep Black / OLED Void) -->
+  <!-- Base Dark Canvas -->
   <rect width="920" height="280" rx="18" fill="url(#bgGrad)"/>
   <rect width="920" height="280" rx="18" fill="url(#ambientLime)"/>
   <rect width="920" height="280" rx="18" fill="url(#cyberGrid)"/>
@@ -91,7 +86,7 @@
     <circle cx="16" cy="0" r="5.5" fill="#FFBD2E"/>
     <circle cx="32" cy="0" r="5.5" fill="#27C93F"/>
     <text x="54" y="4" fill="#8B949E" font-family="'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="500">
-      nick@core ~ <tspan fill="#39FF14">system/active</tspan>
+      nick@core ~ <tspan fill="#39FF14">applied-ai/active</tspan>
     </text>
   </g>
 
@@ -102,40 +97,40 @@
     <circle cx="840" cy="65" r="4.5" fill="#39FF14" filter="url(#neonGlow)"/>
   </g>
 
-  <!-- Main Headline (20% Crisp White with 10% Lime Gradient) -->
+  <!-- Main Headline -->
   <text x="48" y="128" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif" font-size="52" font-weight="900" letter-spacing="-1">
     Hi, I'm <tspan fill="url(#limeGrad)" filter="url(#subtleGlow)">Nick</tspan>
   </text>
 
-  <!-- Subtitle (20% Silver High-Contrast Typography) -->
+  <!-- Subtitle -->
   <text x="48" y="172" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2">
-    Computer Science Graduate <tspan fill="#39FF14">✦</tspan> AI &amp; Vision Engineer <tspan fill="#39FF14">✦</tspan> Intelligent Systems
+    Applied AI &amp; Python Developer <tspan fill="#39FF14">✦</tspan> RAG &amp; LangGraph Agents <tspan fill="#39FF14">✦</tspan> FastAPI Backends
   </text>
 
   <!-- Tagline / Mission -->
   <text x="48" y="202" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400">
-    Architecting computer vision pipelines, full-stack backends, and autonomous agent workflows.
+    Building practical RAG pipelines, stateful LLM agents, and async Python APIs.
   </text>
 
   <!-- Status Badges / Tech HUD -->
   <g transform="translate(48, 224)">
-    <!-- Pill 1: OpenCV / YOLO -->
-    <rect width="185" height="30" rx="15" fill="#121822" stroke="#39FF14" stroke-opacity="0.4" stroke-width="1"/>
+    <!-- Pill 1: RAG & ChromaDB -->
+    <rect width="195" height="30" rx="15" fill="#121822" stroke="#39FF14" stroke-opacity="0.4" stroke-width="1"/>
     <circle cx="16" cy="15" r="4" fill="#39FF14" filter="url(#neonGlow)"/>
-    <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">OpenCV &amp; YOLO</text>
+    <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">RAG &amp; ChromaDB</text>
 
-    <!-- Pill 2: Python & C# -->
-    <g transform="translate(195, 0)">
-      <rect width="195" height="30" rx="15" fill="#121822" stroke="#30363D" stroke-width="1"/>
+    <!-- Pill 2: LangGraph & Gemini -->
+    <g transform="translate(205, 0)">
+      <rect width="205" height="30" rx="15" fill="#121822" stroke="#30363D" stroke-width="1"/>
       <circle cx="16" cy="15" r="4" fill="#00FF66"/>
-      <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">Python • C# (.NET)</text>
+      <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">LangGraph &amp; Gemini</text>
     </g>
 
-    <!-- Pill 3: Automation & AI -->
-    <g transform="translate(400, 0)">
-      <rect width="210" height="30" rx="15" fill="#121822" stroke="#30363D" stroke-width="1"/>
+    <!-- Pill 3: FastAPI & Async Python -->
+    <g transform="translate(420, 0)">
+      <rect width="225" height="30" rx="15" fill="#121822" stroke="#30363D" stroke-width="1"/>
       <circle cx="16" cy="15" r="4" fill="#39FF14"/>
-      <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">AI Agents &amp; Pipelines</text>
+      <text x="28" y="19" fill="#E6EDF3" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">FastAPI • Async Python</text>
     </g>
   </g>
 </svg>
