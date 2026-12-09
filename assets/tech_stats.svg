@@ -4,10 +4,6 @@
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="100%" stop-color="#080C11"/>
     </linearGradient>
-    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#39FF14"/>
-      <stop offset="100%" stop-color="#00FF66"/>
-    </linearGradient>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feComposite in="SourceGraphic" in2="blur" operator="over"/>
@@ -21,7 +17,7 @@
   <g transform="translate(25, 30)">
     <circle cx="0" cy="0" r="4" fill="#39FF14" filter="url(#glow)"/>
     <text x="14" y="4" fill="#39FF14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">
-      CORE ENGINEERING METRICS
+      CURRENT ENGINEERING FOCUS
     </text>
   </g>
 
@@ -29,53 +25,51 @@
   <line x1="25" y1="44" x2="470" y2="44" stroke="#1F2937" stroke-width="1"/>
 
   <!-- Stats Grid -->
-  <!-- Row 1: Specialization (Left) & Backend Stack (Right) -->
   <g transform="translate(25, 72)">
     <text x="0" y="0" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500">
-      Specialization
+      LLMs &amp; Agentic Workflows
     </text>
     <text x="0" y="18" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">
-      AI &amp; Computer Vision
+      RAG &amp; LangGraph Agents
     </text>
     <text x="0" y="34" fill="#39FF14" font-family="'Fira Code', monospace" font-size="11" font-weight="600">
-      [YOLO • OpenCV]
+      [Gemini • ReAct • Memory]
     </text>
   </g>
 
   <g transform="translate(265, 72)">
     <text x="0" y="0" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500">
-      Backend Stack
+      Python Backend Stack
     </text>
     <text x="0" y="18" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">
-      C# (.NET) &amp; Python
+      FastAPI &amp; Async Python
     </text>
     <text x="0" y="34" fill="#39FF14" font-family="'Fira Code', monospace" font-size="11" font-weight="600">
-      [REST APIs • Systems]
+      [Pydantic V2 • JWT Auth]
     </text>
   </g>
 
-  <!-- Row 2: Pipelines & Extraction (Left) & Database Engine (Right) -->
   <g transform="translate(25, 138)">
     <text x="0" y="0" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500">
-      Pipelines &amp; Extraction
+      Databases &amp; Vectors
     </text>
     <text x="0" y="18" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">
-      Playwright &amp; Pydantic
+      ChromaDB &amp; SQLAlchemy 2.0
     </text>
   </g>
 
   <g transform="translate(265, 138)">
     <text x="0" y="0" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500">
-      Database Engine
+      Core ML &amp; Testing
     </text>
     <text x="0" y="18" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">
-      Microsoft SQL Server
+      PyTorch • Scikit-Learn • Pytest
     </text>
   </g>
 
   <!-- Header Micro Badge -->
   <g transform="translate(420, 30)">
     <rect x="-30" y="-12" width="75" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="7" y="1" text-anchor="middle" fill="#39FF14" font-family="'Fira Code', monospace" font-size="10" font-weight="600">VERIFIED</text>
+    <text x="7" y="1" text-anchor="middle" fill="#39FF14" font-family="'Fira Code', monospace" font-size="10" font-weight="600">ACTIVE</text>
   </g>
 </svg>
