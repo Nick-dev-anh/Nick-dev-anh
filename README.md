@@ -13,9 +13,9 @@
   </picture>
 
   <p align="center">
+    <a href="https://hamidaskari.site/" target="_blank"><picture><img src="https://img.shields.io/badge/Portfolio-hamidaskari.site-05070A?style=for-the-badge&logo=googlechrome&logoColor=39FF14&labelColor=05070A" alt="Portfolio" /></picture></a>
     <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=05070A" alt="LinkedIn" /></picture></a>
     <picture><img src="https://img.shields.io/badge/Email-nick.dev.anh@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=05070A" alt="Email" /></picture>
-    <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=05070A" alt="GitHub" /></picture>
     <picture><img src="https://img.shields.io/badge/Status-Open%20to%20AI%20Roles-05070A?style=for-the-badge&logo=codeforces&logoColor=39FF14&labelColor=05070A" alt="Status" /></picture>
   </p>
 
@@ -27,6 +27,7 @@
 
 ```yaml
 identity: Nick
+portfolio: https://hamidaskari.site/
 linkedin: https://www.linkedin.com/in/nick-dev-anh/
 education: B.S. in Computer Science
 focus:
@@ -105,9 +106,9 @@ Always learning, building, and shipping practical AI systems in Python.
 ```
 
 <p align="center">
+  <a href="https://hamidaskari.site/" target="_blank"><picture><img src="https://img.shields.io/badge/Portfolio-hamidaskari.site-05070A?style=for-the-badge&logo=googlechrome&logoColor=39FF14&borderColor=39FF14" alt="Portfolio" /></picture></a>
   <a href="https://www.linkedin.com/in/nick-dev-anh/" target="_blank"><picture><img src="https://img.shields.io/badge/LinkedIn-nick--dev--anh-05070A?style=for-the-badge&logo=linkedin&logoColor=39FF14&borderColor=39FF14" alt="LinkedIn" /></picture></a>
   <picture><img src="https://img.shields.io/badge/Email-nick.dev.anh@gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=39FF14&borderColor=39FF14" alt="Email" /></picture>
-  <picture><img src="https://img.shields.io/badge/GitHub-Nick--dev--anh-05070A?style=for-the-badge&logo=github&logoColor=39FF14&borderColor=39FF14" alt="GitHub" /></picture>
 </p>
 
 <p align="center">
